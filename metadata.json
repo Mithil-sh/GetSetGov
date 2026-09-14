@@ -1,0 +1,10 @@
+{
+  "name": "GetSetGov",
+  "description": "Conversational guide solely for Indian Centre and State Government schemes, eligibility criteria, and legal documentation requirements.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
